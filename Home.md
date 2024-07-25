@@ -9,5 +9,13 @@
 |Connection|I2C|UART/I2C|
 |Datasheet|[PDF](https://files.atlas-scientific.com/oem-dev-board.pdf)|[PDF](https://files.atlas-scientific.com/electrically-isolated-ezo-carrier-board.pdf)|
 |Isolation|None|Yes|
+|Available|Al & Anuj|Al only|
 
 ## Sensor boards
+||pH|Conductivity|
+|:--|:--:|:--:|
+|Connectivity|UART / I2C | I2C only|
+|Image|![](https://atlas-scientific.com/files/pH-OEM-Circuit-02-1.jpg)|![](https://atlas-scientific.com/files/Conductivity-OEM-Circuit-02-1.jpg)
+|Driver status||Communicates with sensor<br/>Calibration APIs pending|
+|Available|Al & Anuj|Al & Anuj|
+|Datasheet|[pdf](https://files.atlas-scientific.com/oem_pH_datasheet.pdf)|[pdf](https://files.atlas-scientific.com/EC_oem_datasheet.pdf)|
