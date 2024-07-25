@@ -16,6 +16,6 @@
 |:--|:--:|:--:|
 |Connectivity|UART / I2C | I2C only|
 |Image|![](https://atlas-scientific.com/files/pH-OEM-Circuit-02-1.jpg)|![](https://atlas-scientific.com/files/Conductivity-OEM-Circuit-02-1.jpg)
-|Driver status||Communicates with sensor<br/>Calibration APIs pending|
+|Driver status|Not ready<br/>Initial registers are identical to Conductivity sensor, but reading and calibration are not|Communicates with sensor<br/>Calibration APIs pending|
 |Available|Al & Anuj|Al & Anuj|
 |Datasheet|[pdf](https://files.atlas-scientific.com/oem_pH_datasheet.pdf)|[pdf](https://files.atlas-scientific.com/EC_oem_datasheet.pdf)|
